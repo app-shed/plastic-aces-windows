@@ -1,0 +1,24 @@
+{
+  "name": "Plastic Aces: 1:72",
+  "short_name": "Plastic Aces",
+  "description": "1:72 scale snap-together model warbirds dogfighting across a 1954 family home and backyard garden.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#14181f",
+  "theme_color": "#141b24",
+  "categories": ["games", "action", "simulation"],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
